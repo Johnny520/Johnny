@@ -25,7 +25,7 @@ hero:
 features:
   - icon: 💬
     title: WCX · 微信增强模块
-    details: 200+ 功能开关的微信增强模块：防撤回、脚本插件中心、批量操作，外加去混淆分析工具。
+    details: 300+ 功能开关的微信增强模块：防撤回、群聊管理、脚本插件中心、批量操作，外加去混淆分析工具。
     link: /projects/wcx
     linkText: 查看详情
   - icon: 🛡️
